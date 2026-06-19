@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/agenticraptor/portspy/releases/download/v0.1.0/portspy_0.1.0_windows_amd64.zip",
+            "bin": [
+                "portspy.exe"
+            ],
+            "hash": "e840d43ecea9da92f5de1ae9f40522ff7e621daedd77a4191769c7281e0859e6"
+        }
+    },
+    "homepage": "https://github.com/agenticraptor/portspy",
+    "license": "MIT",
+    "description": "See what's running on every local port and free it up in one keystroke"
+}
